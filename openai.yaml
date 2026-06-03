@@ -1,0 +1,7 @@
+interface:
+  display_name: "Report"
+  short_description: "把进展压缩成简短可发送汇报"
+  default_prompt: "Use $report to rewrite this update into a concise status report I can send directly."
+
+policy:
+  allow_implicit_invocation: true
